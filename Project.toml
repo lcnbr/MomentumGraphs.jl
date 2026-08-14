@@ -22,7 +22,7 @@ TermInterface = "8ea1fca8-c5ef-4a55-8b96-4e9afe9c9a3c"
 
 MLStyle = "0.4"
 Bijections = "0.1"
-TermInterface = "0.3"
+TermInterface = "0.2"
 Symbolics = "4"
 StatsBase = "0.33"
 SymbolicUtils = "0.19"

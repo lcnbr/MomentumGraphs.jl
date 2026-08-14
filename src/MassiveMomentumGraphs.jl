@@ -1,9 +1,15 @@
-module MassiveMomentumGraphs
+#= module MassiveMomentumGraphs
 
 using Catlab
-  
-import ...Fields: mass
+using Catlab.CategoricalAlgebra
+using ...Fields
+using Catlab
+using Catlab.CategoricalAlgebra
+using Catlab.CategoricalAlgebra.CSets, Catlab.Graphics, Catlab.Graphs, Catlab.Graphics.GraphvizGraphs
 
+using ...Form
+import ...MomentumGraphs: SchMomentumGraph, AbstractMomentumGraph
+ =#
 
 @present SchMassiveMomentumGraph <: SchMomentumGraph begin
 Weight::AttrType
@@ -105,7 +111,7 @@ function to_graphviz_property_graph(g::AbstractMassiveMomentumGraph;
 end
 
 
-end
+#= end =#
 
 
 

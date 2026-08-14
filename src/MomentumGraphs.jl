@@ -7,7 +7,6 @@ function mass end
 include("Fields.jl")
 
 
-using .Form
 import Symbolics: variables,value,solve_for
 using DirectedHalfEdgeGraphs
 
@@ -159,16 +158,8 @@ end
 
   
 
-
-
-
-
-
-
 include("MassiveMomentumGraphs.jl")
-
 include("FieldGraphs.jl")
-
 include("Diagrams.jl")
 
 end

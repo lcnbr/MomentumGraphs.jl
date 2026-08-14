@@ -1,4 +1,4 @@
-module Diagrams
+#= module Diagrams =#
 
 abstract type AbstractDiagram end
 
@@ -13,7 +13,7 @@ struct qDiagram{G}
   nickel_index::String 
 end
 using CSetAutomorphisms
-using .FieldGraphs
+
 
 function qDiagram(;
   H::AbstractVector{Int},
@@ -57,4 +57,4 @@ struct Theory
   propagatorrules::AbstractVector{Propagator}
 end
 
-end
+#= end =#

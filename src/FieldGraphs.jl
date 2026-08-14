@@ -1,18 +1,18 @@
-module FieldGraphs
-
+#= module FieldGraphs
+ =#
 export FieldGraph, field
-using DirectedHalfEdgeGraphs
+#= using DirectedHalfEdgeGraphs
 using ...Form
 using ...Fields
 using Catlab
 using Catlab.CategoricalAlgebra
-using Catlab.CategoricalAlgebra.CSets, Catlab.Graphics, Catlab.Graphs, Catlab.Graphics.GraphvizGraphs
+using Catlab.CategoricalAlgebra.CSets, Catlab.Graphics, Catlab.Graphs, Catlab.Graphics.GraphvizGraphs =#
 
 
 import DirectedHalfEdgeGraphs: add_dangling_edges!, add_dangling_edge!,
   half_edge_pairs, add_half_edge_pairs!,
   add_half_edges!, nickel_index, sort, to_graphviz, to_graphviz_property_graph
-import ...MassiveMomentumGraphs: SchMassiveMomentumGraph, AbstractMassiveMomentumGraph, momentum, mass
+#= import ...MassiveMomentumGraphs: SchMassiveMomentumGraph, AbstractMassiveMomentumGraph, momentum, mass =#
 
 import Symbolics: variables, value, solve_for
 
@@ -34,7 +34,7 @@ mass(f::AbstractField) = Fields.mass(f)
 mass(::Type{T}) where {T<:AbstractField} = Fields.mass(T)
 
 
-import Fields: field
+
 field(g::AbstractFieldGraph, args...) = subpart(g, args..., :field)
 sort(g::AbstractFieldGraph, args...) = sort(args..., by=e -> mass(g, e))
 
@@ -198,6 +198,6 @@ function to_graphviz_property_graph(g::AbstractFieldGraph;
   pg
 end
 
+#= 
 
-
-end
+end =#

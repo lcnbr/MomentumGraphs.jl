@@ -1,5 +1,5 @@
-module Fields
-using ...Form
+#= module Fields
+using ...Form =#
 export AbstractField,AbstractScalarField,ScalarField,AbstractVectorField,VectorField,AbstractTensorField,TensorField,AbstractGaugeVectorField,GaugeVectorField,decoration,ismassless,AdjointField,basefield,color,isadjoint,isselfadjoint
 
 abstract type AbstractField end
@@ -143,4 +143,4 @@ end
 
 Base.show(io::IO, ::MIME"text/plain", ::Type{GaugeVectorField{Kind}}) where Kind = print(io,(string("Gauge: ",Kind)))
   
-end
+#= end =#

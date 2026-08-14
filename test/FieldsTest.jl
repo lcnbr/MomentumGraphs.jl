@@ -30,6 +30,8 @@ a=Phi1(Phi1(:ψ))
 adjoint.([a,a,a])
 (a)'
 
+[ScalarField{:s} for i in 1:3]
+
 
 struct test
   fielt

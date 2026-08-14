@@ -3,7 +3,7 @@ using DirectedHalfEdgeGraphs
 using MomentumGraphs
 using Test
 using Catlab.CategoricalAlgebra.CSets
-using MomentumGraphs.Form
+#= using MomentumGraphs.Form =#
 using Symbolics
 using Catlab
 using Catlab.Theories, Catlab.CategoricalAlgebra
